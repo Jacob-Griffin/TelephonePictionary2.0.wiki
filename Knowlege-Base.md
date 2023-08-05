@@ -1,5 +1,3 @@
-# Knowlege Base
-
 Is the game doing something weird? Did it tell you to come here? This page should guide you through known issues and potential edge cases that may come up.
 
 ## "The round got stuck and told me to come here"
