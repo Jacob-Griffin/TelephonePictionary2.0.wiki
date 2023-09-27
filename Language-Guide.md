@@ -1,8 +1,8 @@
 This is a sort of walkthrough of which languages I use in the app, and general structure:
 
-The main app: [Vue.js](vuejs.org)
-Complex Re-usable components: [Stencil.js](stenciljs.com)
-Simple re-usable components: [Raw Javascript (Webcomponent API)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Components)
+- The main app: [Vue.js](vuejs.org)
+- Complex Re-usable components: [Stencil.js](stenciljs.com)
+- Simple re-usable components: [Raw Javascript (Webcomponent API)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Components)
 
 
 ## Vue.js
