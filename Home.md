@@ -1,5 +1,7 @@
 Welcome to the Telephone Pictionary 2.0 wiki!
 
-For now, this will be home to the knowlege base for if players encounter weirdness. I may add design decisions/language guides in the future too to explain exactly which libraries what parts of said libraries are being used.
+Here's a sort of directory of the things this wiki hosts at the moment
+
+### [Language Guide](https://github.com/Jacob-Griffin/TelephonePictionary2.0/wiki/Language-Guide)
 
 ### [Knowledge Base](https://github.com/Jacob-Griffin/TelephonePictionary2.0/wiki/Knowlege-Base)
