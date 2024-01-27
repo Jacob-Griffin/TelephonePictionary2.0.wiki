@@ -29,6 +29,12 @@ The disconnected player should:
 
 At this point, the browser *should* still be holding onto their data, and their rejoining data should autofill. If not, they should type in their username exactly as it was (might help if someone in game copies and sends it to them), and the game id. When rejoining the game, they should be back with almost, if not all the progress they made, but the exact time will *not* be made up. It is up to the host to readjust the time.
 
+## "The round didn't move on, specifically for me"
+
+This is only known to happen if you are done with a round, and the round finishes while you are not tabbed into the game window. This is not consistent behavior though. 
+
+Refreshing the page should fix it.
+
 ## "My round data didn't get restored"
 
 Most global/backup data uses the localStorage api, kind of like a cookie. If you clear your browser data, this data will also be lost. Similarly, if you play in an incognito window, all global data for this game will be lost if the window is closed.
