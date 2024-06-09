@@ -31,9 +31,7 @@ At this point, the browser *should* still be holding onto their data, and their 
 
 ## "The round didn't move on, specifically for me"
 
-This is only known to happen if you are done with a round, and the round finishes while you are not tabbed into the game window. This is not consistent behavior though. 
-
-Refreshing the page should fix it.
+This is only known to happen if you are done with a round, and the round finishes while you are not tabbed into the game window. This issue should be fixed since it re-syncs when you tab back in now, but I'll leave this here just in case. If the issue comes up, be absolutely sure that the round has moved on without you, and refresh if so.
 
 ## "My round data didn't get restored"
 
